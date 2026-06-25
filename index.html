@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Yumi 💙</title>
+<style>
+body{
+margin:0;
+font-family:tahoma;
+background:linear-gradient(135deg,#0052d4,#4364f7,#6fb1fc);
+overflow:hidden;
+text-align:center;
+color:white;
+}
+.container{
+padding:40px 20px;
+}
+.card{
+max-width:700px;
+margin:auto;
+background:rgba(255,255,255,0.15);
+padding:30px;
+border-radius:30px;
+}
+button{
+padding:18px 35px;
+font-size:22px;
+border:none;
+border-radius:20px;
+cursor:pointer;
+}
+.hidden{
+display:none;
+}
+#gift{
+margin-top:30px;
+}
+.cake{
+font-size:100px;
+}
+.flower{
+position:fixed;
+top:-50px;
+font-size:30px;
+animation:fall linear forwards;
+pointer-events:none;
+}
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(360deg);
+}
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+<div class="card">
+
+<h1>🎉 Happy Birthday Yumi 🎉</h1>
+
+<p>💙 برای یومی 💙</p>
+
+<button onclick="openGift()">🎁 باز کردن هدیه</button>
+
+<div id="gift" class="hidden">
+
+<div class="cake">🎂</div>
+
+<h2>✨ تولدت مبارک یومی ✨</h2>
+
+<p>🌷 تو زیباترینی 🌷</p>
+
+<p>💙 امیدوارم امسال پر از اتفاق‌های قشنگ باشه 💙</p>
+
+<h1>🎆🎇🎆</h1>
+
+<p>✨ Yumi, You're Frizni ✨</p>
+
+</div>
+
+</div>
+</div>
+
+<script>
+function openGift(){
+
+document.getElementById("gift").classList.remove("hidden");
+
+setInterval(function(){
+
+let flower=document.createElement("div");
+
+flower.className="flower";
+
+flower.innerHTML=["🌷","🌹","🌸","💙","✨","🎆","🎇"][Math.floor(Math.random()*7)];
+
+flower.style.left=Math.random()*100+"vw";
+
+flower.style.animationDuration=(Math.random()*4+4)+"s";
+
+document.body.appendChild(flower);
+
+setTimeout(function(){
+flower.remove();
+},8000);
+
+},300);
+
+}
+</script>
+
+</body>
+</html>
